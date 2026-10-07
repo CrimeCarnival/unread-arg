@@ -1,0 +1,13 @@
+.env
+.env.*
+.DS_Store
+.claude/
+.codex/
+.agents/
+.netlify/
+.deploy-tools/
+node_modules/
+dist/
+*.zip
+1.0-backup-*/
+

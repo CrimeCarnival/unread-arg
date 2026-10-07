@@ -1,0 +1,70 @@
+[
+  {
+    "id": "win",
+    "prompt": "Use case: photorealistic-natural. Asset type: standalone landscape family album photo for fictional ARG game. View from inside an ordinary Chinese hospital room through a slightly dirty aluminum window, green trees and blue sky outdoors, edge of white bed and pale curtain visible. Quiet sunny afternoon. Real photographic capture, natural textures, ordinary household snapshot, restrained emotion, landscape 4:3 composition. No illustration, no collage, no border except specified physical print, no watermark, no advertising polish. Save resulting asset for project integration.",
+    "source": "/Users/heqichang/.codex/generated_images/01a1141e-ca7e-7851-a6e8-51f5e5a32400/exec-e19d5992-e27a-4ac9-babe-843b707345fe.png",
+    "tool": "built-in imagegen"
+  },
+  {
+    "id": "scarf",
+    "prompt": "Use case: photorealistic-natural. Asset type: standalone landscape family album photo for fictional ARG game. Half knitted grey wool scarf on worn wood table in modest Chinese older woman's home, bamboo knitting needles still in loops, grey yarn ball, warm late afternoon window light. Clearly unfinished. Real photographic capture, natural textures, ordinary household snapshot, restrained emotion, landscape 4:3 composition. No illustration, no collage, no border except specified physical print, no watermark, no advertising polish. Save resulting asset for project integration.",
+    "source": "/Users/heqichang/.codex/generated_images/01a1141e-ca7e-7851-a6e8-51f5e5a32400/exec-94693b23-d57b-4187-a310-dad99ab49097.png",
+    "tool": "built-in imagegen"
+  },
+  {
+    "id": "note",
+    "prompt": "Use case: photorealistic-natural. Asset type: standalone landscape family album photo for fictional ARG game. Close frontal photograph of a worn white refrigerator in modest Chinese home, red round magnet holding a large blank pale yellow square note centered. Paper occupies 75 percent of image. No writing anywhere on the paper, evenly lit paper for later text overlay. Real photographic capture, natural textures, ordinary household snapshot, restrained emotion, landscape 4:3 composition. No illustration, no collage, no border except specified physical print, no watermark, no advertising polish. Save resulting asset for project integration.",
+    "source": "/Users/heqichang/.codex/generated_images/01a1141e-ca7e-7851-a6e8-51f5e5a32400/exec-f192f392-37fc-47cb-b5be-14af52478ced.png",
+    "tool": "built-in imagegen"
+  },
+  {
+    "id": "station2",
+    "prompt": "Use case: photorealistic-natural. Asset type: standalone landscape family album photo for fictional ARG game. Lonely railway station forecourt in small Chinese city early morning, empty wooden bench foreground, station doors distant and commuters blurred, photo taken by an elderly mother standing outside, wistful, no featured people. Real photographic capture, natural textures, ordinary household snapshot, restrained emotion, landscape 4:3 composition. No illustration, no collage, no border except specified physical print, no watermark, no advertising polish. Save resulting asset for project integration.",
+    "source": "/Users/heqichang/.codex/generated_images/01a1141e-ca7e-7851-a6e8-51f5e5a32400/exec-7e5d6990-caaa-4ac3-9bff-33b2ba63e5e3.png",
+    "tool": "built-in imagegen"
+  },
+  {
+    "id": "selfie",
+    "prompt": "Use case: photorealistic-natural. Asset type: standalone landscape family album photo for fictional ARG game. Imperfect first smartphone selfie by a 63 year old Chinese mother, short salt and pepper bob, oval face, thin dark reading glasses, lavender knitted cardigan, gentle shy smile, modest cream walled living room, slightly awkward high camera angle and framing, real wrinkles. Real photographic capture, natural textures, ordinary household snapshot, restrained emotion, landscape 4:3 composition. No illustration, no collage, no border except specified physical print, no watermark, no advertising polish. Save resulting asset for project integration.",
+    "source": "/Users/heqichang/.codex/generated_images/01a1141e-ca7e-7851-a6e8-51f5e5a32400/exec-a75ea821-a2b8-480e-b644-abf42bfdcb55.png",
+    "tool": "built-in imagegen"
+  },
+  {
+    "id": "call",
+    "prompt": "Use case: photorealistic-natural. Asset type: standalone landscape family album photo for fictional ARG game. Photograph of an older smartphone resting upright on a home table showing active video call. Main screen young adult Chinese child with short dark hair in dim rental room, tiny upper right preview a 63 year old Chinese mother with short grey bob, reading glasses and lavender cardigan. Red hangup circle only, no readable text. Slightly blurry screen moire. Real photographic capture, natural textures, ordinary household snapshot, restrained emotion, landscape 4:3 composition. No illustration, no collage, no border except specified physical print, no watermark, no advertising polish. Save resulting asset for project integration.",
+    "source": "/Users/heqichang/.codex/generated_images/01a1141e-ca7e-7851-a6e8-51f5e5a32400/exec-b074b6fb-afa9-4d71-980d-dc081b2a7303.png",
+    "tool": "built-in imagegen"
+  },
+  {
+    "id": "dinner",
+    "prompt": "Use case: photorealistic-natural. Asset type: standalone landscape family album photo for fictional ARG game. Unposed smartphone snapshot of Chinese New Year dinner for one in modest apartment: exactly four home cooked dishes including red braised pork, steamed fish, green vegetables and egg dish on worn round wooden table. One rice bowl one pair chopsticks, empty chair, warm household bulb, small red festival decoration. Real photographic capture, natural textures, ordinary household snapshot, restrained emotion, landscape 4:3 composition. No illustration, no collage, no border except specified physical print, no watermark, no advertising polish. Save resulting asset for project integration.",
+    "source": "/Users/heqichang/.codex/generated_images/01a1141e-ca7e-7851-a6e8-51f5e5a32400/exec-640fe0f5-7938-4e4c-99a1-8c0262af24d0.png",
+    "tool": "built-in imagegen",
+    "edit": {
+      "prompt": "Remove the young woman entirely; preserve four dishes, one bowl, chopsticks and empty chairs, representing the mother's dinner for one.",
+      "source": "/Users/heqichang/.codex/generated_images/01a1141e-ca7e-7851-a6e8-51f5e5a32400/exec-33b52a73-14e3-4739-a2b3-ca0b82037bc5.png"
+    }
+  },
+  {
+    "id": "osm",
+    "prompt": "Use case: photorealistic-natural. Asset type: standalone landscape family album photo for fictional ARG game. Osmanthus tree with tiny golden clustered flowers and green leathery leaves outside old Chinese family courtyard doorway, autumn morning, rough plaster wall and aged wood door, fallen golden flowers under tree, candid phone photo. Real photographic capture, natural textures, ordinary household snapshot, restrained emotion, landscape 4:3 composition. No illustration, no collage, no border except specified physical print, no watermark, no advertising polish. Save resulting asset for project integration.",
+    "source": "/Users/heqichang/.codex/generated_images/01a1141e-ca7e-7851-a6e8-51f5e5a32400/exec-c5ac7ac0-dd02-4d44-b130-7f22430bd1ee.png",
+    "tool": "built-in imagegen"
+  },
+  {
+    "id": "station1",
+    "prompt": "Use case: photorealistic-natural. Asset type: standalone landscape family album photo for fictional ARG game. Candid older smartphone photo from mother's viewpoint at a Chinese railway station entrance, young adult child seen from behind with suitcase walking towards doors, grey early morning, goodbye moment, slight motion blur, no recognizable city names. Real photographic capture, natural textures, ordinary household snapshot, restrained emotion, landscape 4:3 composition. No illustration, no collage, no border except specified physical print, no watermark, no advertising polish. Save resulting asset for project integration.",
+    "source": "/Users/heqichang/.codex/generated_images/01a1141e-ca7e-7851-a6e8-51f5e5a32400/exec-339d1551-cb05-4865-9e82-5b9813271a72.png",
+    "tool": "built-in imagegen"
+  },
+  {
+    "id": "bike",
+    "prompt": "Use case: photorealistic-natural. Asset type: standalone landscape family album photo for fictional ARG game. Photograph of a faded physical family print from early 2000s lying flat, slight creased corners, child about six learning to ride small red bicycle in Chinese courtyard, mother about 44 with black bob lavender jacket steadying rear saddle, sunny afternoon, aged consumer film grain, candid imperfect snapshot. Real photographic capture, natural textures, ordinary household snapshot, restrained emotion, landscape 4:3 composition. No illustration, no collage, no border except specified physical print, no watermark, no advertising polish. Save resulting asset for project integration.",
+    "source": "/Users/heqichang/.codex/generated_images/01a1141e-ca7e-7851-a6e8-51f5e5a32400/exec-deb32420-e499-43f8-87af-83b2d3128df4.png",
+    "tool": "built-in imagegen",
+    "edit": {
+      "prompt": "Change only the child to a six year old boy with short dark hair; preserve mother, bicycle, courtyard and faded physical print.",
+      "source": "/Users/heqichang/.codex/generated_images/01a1141e-ca7e-7851-a6e8-51f5e5a32400/exec-e5dbcc57-bd0d-44fb-bbe8-6a7306860a4e.png"
+    }
+  }
+]

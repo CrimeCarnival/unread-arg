@@ -1,0 +1,20 @@
+[
+  {
+    "id": "miss-you",
+    "text": "……也没什么事。<#1.4#>就是想听听你声音。<#1.8#>你忙你的，<#0.8#>不用回。",
+    "emotion": "sad",
+    "speed": 0.8,
+    "duration": 14.76,
+    "model": "speech-2.8-hd",
+    "voice": "Chinese (Mandarin)_Kind-hearted_Elder"
+  },
+  {
+    "id": "scarf",
+    "text": "孩子啊，<#1.2#>妈最近在给你织围巾，灰色的，<#1.2#>你小时候说灰色好看……<#2.2#>也不知道你现在还喜不喜欢。<#1.6#>你那儿冬天冷，你上班路上戴。<#1.6#>妈手慢，可能要织一阵子。<#1.8#>你别嫌土啊。",
+    "emotion": "calm",
+    "speed": 0.78,
+    "duration": 36.684,
+    "model": "speech-2.8-hd",
+    "voice": "Chinese (Mandarin)_Kind-hearted_Elder"
+  }
+]
